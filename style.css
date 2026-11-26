@@ -1,0 +1,181 @@
+/* ==========================================================================
+   1. VARIÁVEIS DE PADRONIZAÇÃO
+   ========================================================================== */
+:root {
+    --cor-primaria: #0f172a;
+    --cor-secundaria: #2563eb;
+    --cor-fundo: #f1f5f9;
+    --cor-superficie: #ffffff;
+    --cor-texto: #1e293b;
+    --cor-texto-suave: #475569;
+    --fonte-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==========================================================================
+   2. RESET E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Classe reutilizável para centralizar o conteúdo */
+.container {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   3. CABEÇALHO E MENU DE NAVEGAÇÃO
+   ========================================================================== */
+.cabecalho-projeto {
+    background-color: var(--cor-primaria);
+    color: var(--cor-superficie);
+    padding: 1.5rem 0;
+    border-bottom: 4px solid var(--cor-secundaria);
+}
+
+.cabecalho-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.titulo-projeto {
+    font-size: 1.5rem;
+}
+
+.lista-navegacao {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.link-navegacao {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.link-navegacao:hover {
+    color: #60a5fa;
+}
+
+/* ==========================================================================
+   4. SEÇÕES DE CONTEÚDO
+   ========================================================================== */
+.secao-conteudo {
+    margin-top: 2.5rem;
+}
+
+.titulo-secao {
+    font-size: 1.6rem;
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+}
+
+/* Seção explicativa */
+.secao-sobre {
+    background-color: var(--cor-superficie);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.texto-descricao {
+    color: var(--cor-texto-suave);
+    font-size: 1.05rem;
+}
+
+/* Seção de tecnologias */
+.secao-tecnologias {
+    margin-bottom: 3rem;
+}
+
+.grade-tecnologias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Estilo base compartilhado entre os três cards (evita repetição) */
+.card-tecnologia {
+    background-color: var(--cor-superficie);
+    padding: 1.75rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border-top: 5px solid var(--cor-secundaria);
+}
+
+.card-tecnologia h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.3rem;
+    color: var(--cor-primaria);
+}
+
+.card-tecnologia p {
+    color: var(--cor-texto-suave);
+}
+
+/* Destaques individuais por tecnologia */
+.card-html {
+    border-top-color: #e34f26;
+}
+
+.card-css {
+    border-top-color: #1572b6;
+}
+
+.card-js {
+    border-top-color: #eab308;
+}
+
+/* ==========================================================================
+   5. RODAPÉ
+   ========================================================================== */
+.rodape-projeto {
+    background-color: var(--cor-primaria);
+    color: #e2e8f0;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: auto;
+}
+
+.texto-ano {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-top: 0.4rem;
+}
+
+/* ==========================================================================
+   6. RESPONSIVIDADE (CELULARES E TABLETS)
+   ========================================================================== */
+@media (max-width: 700px) {
+    .cabecalho-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lista-navegacao {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
